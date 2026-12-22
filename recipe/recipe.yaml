@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.0"
+  version: "26.12.0"
 
 package:
   name: pytest-conda-solvers
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pytest-conda-solvers/pytest_conda_solvers-${{ version }}.tar.gz
-  sha256: 92b38e1ca5a8fa03183dea85712770c2602328756d7f73f1fc0d3edfa86830d9
+  sha256: 5be6cbdce5ba5e5a4a2551ce7c53f7358843e2fe9f379a76ddd4caafdd963730
 
 build:
   number: 0
